@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+*.env
+
+# VS Code
+.vscode/
+
+# Project specific
+vision_speed_smoothing_ai/runs/
+vision_speed_smoothing_ai/results/
+# keeping models for now, but usually large models are ignored
+# vision_speed_smoothing_ai/models/
+
+# OS
+.DS_Store
+Thumbs.db
