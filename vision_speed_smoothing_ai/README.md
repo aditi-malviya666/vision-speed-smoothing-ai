@@ -36,7 +36,7 @@ The system uses advanced Computer Vision (SegFormer + Visual Odometry) to analyz
 *   **🧠 Neural Radiance Fields (NeRF) Memory**:
     *   Builds a high-fidelity 3D "Neural Map" of the environment in real-time.
     *   Allows the car to "remember" past locations, creating a digital twin of the chaos it drove through.
-*   **� systematic Evaluation (Science Layer)**:
+*   **🧪 Systematic Evaluation (Science Layer)**:
     *   **Stress Test Module**: Automatically injects "Worst-Case Scenarios" (Sudden Glare, Surprise Obstacles) to test system robustness.
     *   **Safety Metrics**: Tracks **Disengagement Rate** (Human Panic Braking) and **Safety Violations** in real-time.
 *   **📉 True Uncertainty Quantification (Doubt Layer)**:
@@ -48,7 +48,7 @@ The system uses advanced Computer Vision (SegFormer + Visual Odometry) to analyz
 *   **🔥 Explainable AI (XAI) Heatmaps (Transparency Layer)**:
     *   **Real-Time Saliency**: Overlays a "Heatmap" glowing red on obstacles that caused the AI to brake.
     *   **Transparency**: Shows *why* the decision was made.
-*   **�📡 Precision Mapping (VO Refinement)**:
+*   **�️ Precision Mapping (VO Refinement)**:
     *   Uses **Semantic Segmentation** to "mask out" moving vehicles.
     *   Ensures the 3D Map only tracks static world objects (Road, Buildings), preventing map drift.
 *   **🌦️ Dynamic Weather Engine**: Automatically cycles through **Sunny**, **Rainy**, **Night**, and **Mirror** modes to keep the drive interesting.
@@ -56,6 +56,7 @@ The system uses advanced Computer Vision (SegFormer + Visual Odometry) to analyz
     *   **Auto-Pilot**: If the driver's face is not detected, the system automatically takes control.
     *   **Lane Keeping**: Follows the center of the road using semantic segmentation.
     *   **Safe Stopping**: Slows down or stops if obstacles are detected, ensuring safety even without human input.
+
 ---
 
 ## 💻 System Requirements
@@ -140,8 +141,8 @@ Once the simulator starts:
 
 ---
 
-## � HUD Legend (Visual Guide)
-### 🎨 Visual Elements
+## 🎨 HUD Legend (Visual Guide)
+### Visual Elements
 *   **🟣 Pink/Purple Arrows**: **Ghost Planning**. Shows where other cars *might* go.
 *   **🔴 Red Flashing Border**: **Pedestrian Intent**. Warns that a person might cross.
 *   **🔥 Glowing Red Heatmap**: **XAI Saliency**. The specific object causing the AI to brake.
@@ -163,7 +164,7 @@ Once the simulator starts:
 
 ---
 
-## �🔧 Technical Architecture
+## 🔧 Technical Architecture
 
 ### The Brain (Perception)
 *   **Model**: `nvidia/segformer-b0-finetuned-cityscapes`
@@ -185,16 +186,6 @@ Once the simulator starts:
 *   **"RuntimeError: Mat1 and Mat2 shapes..."**: This is fixed! The system now auto-resizes videos.
 *   **Slow Performance**: This is a heavy AI application. If it lags, try resizing your video to a smaller resolution (e.g., 640x480) before loading it.
 *   **UI Cutoff/Overlap**: The new dashboard is designed for **1600x900**. Ensure your monitor resolution is high enough.
-
-## 🔮 Future Roadmap (Suggestions)
-*   **Hardware Integration**: Connect a Logitech G29 Racing Wheel for realistic steering.
-*   **Lane Keeping Assist (LKA)**: Add logic to automatically steer the car to the center of the lane.
-*   **Voice Control**: Use speech recognition to change weather modes ("Alexa, make it sunny").
-
----
-
-## 📂 Source Code
-**GitHub Repository**: [https://github.com/vishalsnghkush/vision-speed-smoothing-ai](https://github.com/vishalsnghkush/vision-speed-smoothing-ai)
 
 ---
 
